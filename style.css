@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #333;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+.tab-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    background-color: #333;
+    transition: background-color 0.3s;
+}
+
+.tab-link:hover, .tab-link.active {
+    background-color: #00bcd4;
+}
+
+.tab-content {
+    margin-top: 20px;
+}
+
+.tab-content.hidden {
+    display: none;
+}
+
+/* Player de Vídeo */
+#video-player {
+    width: 100%;
+    height: 500px;
+    background-color: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+
+.placeholder-message {
+    text-align: center;
+    line-height: 500px; /* Alinha o texto verticalmente */
+    margin: 0;
+    font-style: italic;
+    color: #888;
+}
+
+#video-player iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Estilo para as listas de séries/filmes */
+.series-item, .movie-item, .episode-item {
+    background-color: #222;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.series-item:hover, .movie-item:hover, .episode-item:hover {
+    background-color: #444;
+}
+
+h2 {
+    color: #00bcd4;
+}
+
+/* Classes para subníveis (Temporadas, Episódios) */
+.season-list, .episode-list {
+    margin-top: 10px;
+    margin-left: 20px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.episode-item {
+    font-size: 14px;
+    padding: 10px;
+}
+
+.series-title, .movie-title {
+    font-weight: bold;
+}
